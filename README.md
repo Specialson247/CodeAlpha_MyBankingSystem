@@ -1,6 +1,6 @@
-CodeAlpha_My Banking System
+My Banking System
 
-A simple Banking System developed in C as part of my CodeAlpha C Programming Internship.
+A simple command-line Banking System developed in C as part of my CodeAlpha C Programming Internship.
 
 Features
 
@@ -10,24 +10,29 @@ Features
 - Save account information using file handling
 - Retain account balance between program runs
 
-Concepts Used
+Technologies
 
-- C Functions
+- Programming Language: C
+- Development Environment: Cxxdroid
+
+Concepts Applied
+
 - Structures ("struct")
-- File Handling
-- Conditional Statements
+- Functions
+- File handling
+- Conditional statements
 - Loops
+- Pointers
 
-Programming Language
+How to Run
 
-C
-
-Development Environment
-
-Cxxdroid
+- Open "MyBankingSystem.c" in a C compiler.
+- Compile and run the program.
 
 Internship
 
 CodeAlpha C Programming Internship
 
-This project was developed to demonstrate practical understanding of basic C programming concepts through a simple banking application.
+Author
+
+Specialson247
